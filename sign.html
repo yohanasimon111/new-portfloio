@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Portfolio</title>
+   
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;900&display=swap');
+
+        input {
+            caret-color: red;
+        }
+
+        body {
+            margin: 0;
+            width: 100vw;
+            height: 100vh;
+            background: #ecf0f3;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            justify-content: center;
+            place-items: center;
+            overflow: hidden;
+            font-family: poppins;
+        }
+
+        .container {
+            position: relative;
+            width: 350px;
+            height: 700px;
+            border-radius: 20px;
+            padding: 40px;
+            box-sizing: border-box;
+            background: #ecf0f3;
+            box-shadow: 14px 14px 20px #cbced1, -14px -14px 20px white;
+        }
+
+        .home-btn {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            background: #ecf0f3;
+            border: none;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            box-shadow: 6px 6px 6px #cbced1, -6px -6px 6px white;
+            transition: 0.3s;
+            color: #1DA1F2;
+            font-size: 18px;
+        }
+
+        .home-btn:hover {
+            box-shadow: none;
+            transform: translateY(-2px);
+        }
+
+        .brand-logo {
+            height: 100px;
+            width: 100px;
+            background: url("./WhatsApp\ Image\ 2025-09-26\ at\ 08.26.08_d3bff637.jpg");
+            margin: auto;
+            border-radius: 50%;
+            box-sizing: border-box;
+            box-shadow: 7px 7px 10px #cbced1, -7px -7px 10px white;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .brand-title {
+            margin-top: 10px;
+            font-weight: 900;
+            font-size: 1.8rem;
+            color: #1DA1F2;
+            letter-spacing: 1px;
+        }
+
+        .inputs {
+            text-align: left;
+            margin-top: 20px;
+        }
+
+        label, input, button {
+            display: block;
+            width: 100%;
+            padding: 0;
+            border: none;
+            outline: none;
+            box-sizing: border-box;
+        }
+
+        label {
+            margin-bottom: 4px;
+            margin-top: 12px;
+        }
+
+        input::placeholder {
+            color: gray;
+        }
+
+        input {
+            background: #ecf0f3;
+            padding: 10px;
+            padding-left: 20px;
+            height: 50px;
+            font-size: 14px;
+            border-radius: 50px;
+            box-shadow: inset 6px 6px 6px #cbced1, inset -6px -6px 6px white;
+        }
+
+        button {
+            color: white;
+            margin-top: 20px;
+            background: #1DA1F2;
+            height: 40px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 900;
+            box-shadow: 6px 6px 6px #cbced1, -6px -6px 6px white;
+            transition: 0.5s;
+        }
+
+        button:hover {
+            box-shadow: none;
+        }
+
+        .social-login {
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .social-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            height: 45px;
+            border-radius: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: 0.3s;
+            border: none;
+            color: white;
+            box-shadow: 6px 6px 6px #cbced1, -6px -6px 6px white;
+        }
+
+        .social-btn:hover {
+            box-shadow: none;
+            transform: translateY(-2px);
+        }
+
+        .google-btn {
+            background: #DB4437;
+        }
+
+        .github-btn {
+            background: #333;
+        }
+
+        .twitter-btn {
+            background: #1DA1F2;
+        }
+
+        .divider {
+            display: flex;
+            align-items: center;
+            margin: 20px 0;
+        }
+
+        .divider::before, .divider::after {
+            content: "";
+            flex: 1;
+            border-bottom: 1px solid #cbced1;
+        }
+
+        .divider span {
+            padding: 0 15px;
+            color: #7f8c8d;
+            font-size: 14px;
+        }
+
+        .login-link {
+            margin-top: 20px;
+            font-size: 14px;
+            color: #7f8c8d;
+        }
+
+        .login-link a {
+            color: #1DA1F2;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .login-link a:hover {
+            text-decoration: underline;
+        }
+
+        .terms {
+            margin-top: 15px;
+            font-size: 12px;
+            color: #7f8c8d;
+        }
+
+        .terms a {
+            color: #1DA1F2;
+            text-decoration: none;
+        }
+
+        .terms a:hover {
+            text-decoration: underline;
+        }
+
+        .back-home-text {
+            margin-top: 15px;
+            font-size: 14px;
+            color: #7f8c8d;
+        }
+
+        .back-home-text a {
+            color: #1DA1F2;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .back-home-text a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Home Button -->
+        <button class="home-btn" onclick="goToHome()">
+            <i class="fas fa-home"></i>
+        </button>
+
+        <div class="brand-logo"></div>
+        <div class="brand-title">SIGN UP</div>
+        <div class="inputs">
+            <label>FULL NAME</label>
+            <input type="text" placeholder="Enter your full name" />
+            <label>EMAIL</label>
+            <input type="email" placeholder="example@test.com" />
+            <label>PASSWORD</label>
+            <input type="password" placeholder="Min 6 characters long" />
+            <label>CONFIRM PASSWORD</label>
+            <input type="password" placeholder="Re-enter your password" />
+            <button type="submit">SIGN UP</button>
+        </div>
+
+        <div class="divider">
+            <span>OR</span>
+        </div>
+
+        <div class="social-login">
+            <button class="social-btn google-btn">
+                <i class="fab fa-google"></i>
+                Sign up with Google
+            </button>
+            <button class="social-btn github-btn">
+                <i class="fab fa-github"></i>
+                Sign up with GitHub
+            </button>
+            <button class="social-btn twitter-btn">
+                <i class="fab fa-twitter"></i>
+                Sign up with Twitter
+            </button>
+        </div>
+
+        <div class="terms">
+            By signing up, you agree to our <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+        </div>
+
+        <div class="login-link">
+            Already have an account? <a href="login.html">Log in</a>
+        </div>
+
+        <div class="back-home-text">
+            <a href="index.html">
+                <i class="fas fa-arrow-left"></i>
+                Back to Home
+            </a>
+        </div>
+    </div>
+
+    <script>
+        // Form submission handler
+        const signupForm = document.querySelector('.inputs');
+        signupForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Basic validation
+            const password = document.querySelector('input[type="password"]').value;
+            const confirmPassword = document.querySelectorAll('input[type="password"]')[1].value;
+            
+            if (password !== confirmPassword) {
+                alert('Passwords do not match!');
+                return;
+            }
+            
+            if (password.length < 6) {
+                alert('Password must be at least 6 characters long!');
+                return;
+            }
+            
+            alert('Account created successfully!');
+            // In a real application, you would handle the signup logic here
+        });
+
+        // Social signup button handlers
+        document.querySelector('.google-btn').addEventListener('click', function() {
+            alert('Redirecting to Google authentication...');
+            // In a real application, you would redirect to Google OAuth
+        });
+
+        document.querySelector('.github-btn').addEventListener('click', function() {
+            alert('Redirecting to GitHub authentication...');
+            // In a real application, you would redirect to GitHub OAuth
+        });
+
+        document.querySelector('.twitter-btn').addEventListener('click', function() {
+            alert('Redirecting to Twitter authentication...');
+            // In a real application, you would redirect to Twitter OAuth
+        });
+
+        // Home navigation function
+        function goToHome() {
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>
